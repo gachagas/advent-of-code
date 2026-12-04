@@ -1,4 +1,3 @@
-
 with open(file="input.txt", mode="r") as file:
     # Read the entire content of the file
     content = file.read()
